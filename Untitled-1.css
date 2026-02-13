@@ -1,0 +1,129 @@
+/* style.css */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #f3f3f3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.app-container {
+    background-color: white;
+    width: 375px; /* Mobile width */
+    height: 667px; /* Mobile height */
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+    align-items: center;
+    color: #cbd5e1;
+}
+
+header i {
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+header .active {
+    color: #fe3c72; /* Dating app brand color */
+}
+
+/* Card Stack */
+.card-container {
+    flex: 1;
+    position: relative;
+    padding: 10px;
+}
+
+.card {
+    position: absolute;
+    width: calc(100% - 20px);
+    height: 100%;
+    border-radius: 10px;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    color: white;
+    transition: transform 0.3s ease-out, opacity 0.3s;
+}
+
+.card-content {
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    padding: 20px;
+    border-radius: 0 0 10px 10px;
+}
+
+.card h2 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+.card p {
+    margin: 5px 0 0;
+    font-size: 1rem;
+}
+
+.no-more-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    color: #ccc;
+    z-index: 0;
+}
+
+/* Buttons */
+.controls {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px;
+    align-items: center;
+}
+
+.control-btn {
+    background: white;
+    border: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.control-btn:active {
+    transform: scale(0.9);
+}
+
+.nope { color: #ec5e6f; }
+.super-like { color: #3fa4fa; width: 45px; height: 45px; font-size: 1.2rem; }
+.like { color: #4cdf93; }
+
+/* Animation Classes */
+.slide-left {
+    transform: translateX(-200%) rotate(-30deg) !important;
+    opacity: 0;
+}
+
+.slide-right {
+    transform: translateX(200%) rotate(30deg) !important;
+    opacity: 0;
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dating App Interface</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <i class="fas fa-user-circle"></i>
+            <i class="fas fa-fire active"></i> <i class="fas fa-comments"></i>
+        </header>
+
+        <div class="card-container" id="card-container">
+            <div class="no-more-cards">
+                <p>No more profiles nearby!</p>
+                <i class="fas fa-radar"></i>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="control-btn nope" id="nope-btn"><i class="fas fa-times"></i></button>
+            <button class="control-btn super-like"><i class="fas fa-star"></i></button>
+            <button class="control-btn like" id="like-btn"><i class="fas fa-heart"></i></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
